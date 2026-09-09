@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#faf9f6" />
+    <title>
+      Screenshot to Animation — Give your screenshots a little life.
+    </title>
+    <meta
+      name="description"
+      content="A new way to turn static screenshots into expressive motion. Watch the demo and join the waitlist for Screenshot to Animation."
+    />
+    <meta
+      property="og:title"
+      content="Your screenshot. Now with a little life."
+    />
+    <meta
+      property="og:description"
+      content="From static capture to something worth watching. Explore the demo and get notified when Screenshot to Animation launches."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#" aria-label="Screenshot to Animation home"
+        ><span class="brand-icon" aria-hidden="true">▰<span>▷</span></span
+        ><span
+          >screenshot<span class="brand-to"> to </span>animation<span
+            class="brand-period"
+            >.</span
+          ></span
+        ></a
+      >
+      <nav aria-label="Main navigation">
+        <a class="nav-demo" href="#demo">The demo</a
+        ><a class="button button-small" href="#waitlist"
+          >Get early access <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <p class="eyebrow">
+          <span class="status-dot"></span> A LITTLE MOTION. A WHOLE NEW STORY.
+        </p>
+        <h1 id="hero-title">
+          Your screenshot.<br />Now with
+          <span class="life"
+            >a little life<svg
+              viewBox="0 0 400 18"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path d="M3 13 Q160 -3 396 9" /></svg></span
+          >.
+        </h1>
+        <p class="hero-description">
+          You made something worth showing.<br />Turn a static screenshot into a
+          moment worth watching.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#waitlist"
+            >Join the waitlist <span aria-hidden="true">↗</span></a
+          ><a class="text-link" href="#demo"
+            ><span class="play-icon" aria-hidden="true">▶</span> See it in
+            motion</a
+          >
+        </div>
+        <p class="microcopy">Currently in the making. Be first to try it.</p>
+      </section>
+      <section class="demo-section wrap" id="demo" aria-labelledby="demo-title">
+        <div class="section-label">
+          <h2 id="demo-title">A still frame. A different feeling.</h2>
+          <span>01 / THE PRODUCT PREVIEW</span>
+        </div>
+        <div class="demo-shell">
+          <div class="demo-toolbar">
+            <div class="demo-file">
+              <span aria-hidden="true">▧</span> code-editor.png
+              <span class="file-tag">DEMO</span>
+            </div>
+            <div class="view-switch" role="group" aria-label="Demo view">
+              <button id="still" aria-pressed="false">Still</button
+              ><button id="motion" aria-pressed="true">
+                In motion <span aria-hidden="true">✦</span>
+              </button>
+            </div>
+          </div>
+          <div class="demo-stage" id="demo-stage">
+            <span class="stage-note"
+              >Same screenshot.<br />A little more ✧</span
+            >
+            <div class="editor-window" id="editor">
+              <div class="titlebar">
+                <span class="traffic-lights" aria-hidden="true"
+                  ><i></i><i></i><i></i></span
+                ><span>useAnimation.ts</span
+                ><span class="editor-language">TS</span>
+              </div>
+              <div class="tab-bar">
+                <span class="tab active">useAnimation.ts</span
+                ><span class="tab">types.ts</span
+                ><span class="tab">index.ts</span>
+              </div>
+              <div class="code-area">
+                <div class="line">
+                  <span class="line-number">1</span
+                  ><span class="line-content"
+                    ><span class="kw">import</span> <span class="op">{</span>
+                    <span class="var">ref</span><span class="op">,</span>
+                    <span class="var">onMounted</span><span class="op">,</span>
+                    <span class="var">onUnmounted</span>
+                    <span class="op">}</span> <span class="kw">from</span>
+                    <span class="str">'vue'</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">2</span
+                  ><span class="line-content"></span>
+                </div>
+                <div class="line">
+                  <span class="line-number">3</span
+                  ><span class="line-content"
+                    ><span class="kw">interface</span>
+                    <span class="type">AnimationOptions</span>
+                    <span class="op">{</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">4</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;<span class="prop">duration</span>:
+                    <span class="type">number</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">5</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;<span class="prop">easing</span>:
+                    <span class="str">'ease'</span> <span class="op">|</span>
+                    <span class="str">'spring'</span> <span class="op">|</span>
+                    <span class="str">'bounce'</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">6</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;<span class="prop">stagger</span
+                    ><span class="op">?:</span>
+                    <span class="type">number</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">7</span
+                  ><span class="line-content"><span class="op">}</span></span>
+                </div>
+                <div class="line">
+                  <span class="line-number">8</span
+                  ><span class="line-content"></span>
+                </div>
+                <div class="line highlight">
+                  <span class="line-number">9</span
+                  ><span class="line-content"
+                    ><span class="kw">export function</span>
+                    <span class="fn">useAnimation</span><span class="op">(</span
+                    ><span class="var">options</span>:
+                    <span class="type">AnimationOptions</span
+                    ><span class="op">)</span> <span class="op">{</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">10</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;<span class="kw">const</span>
+                    <span class="var">progress</span> <span class="op">=</span>
+                    <span class="fn">ref</span><span class="op">(</span
+                    ><span class="num">0</span><span class="op">)</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">11</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;<span class="kw">const</span>
+                    <span class="var">isAnimating</span>
+                    <span class="op">=</span> <span class="fn">ref</span
+                    ><span class="op">(</span><span class="kw">false</span
+                    ><span class="op">)</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">12</span
+                  ><span class="line-content"></span>
+                </div>
+                <div class="line">
+                  <span class="line-number">13</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;<span class="kw">function</span>
+                    <span class="fn">animate</span><span class="op">()</span>
+                    <span class="op">{</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">14</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;&nbsp;&nbsp;<span class="var">isAnimating</span
+                    >.<span class="prop">value</span> <span class="op">=</span>
+                    <span class="kw">true</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">15</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;&nbsp;&nbsp;<span class="fn"
+                      >requestAnimationFrame</span
+                    ><span class="op">(</span><span class="var">tick</span
+                    ><span class="op">)</span></span
+                  >
+                </div>
+                <div class="line">
+                  <span class="line-number">16</span
+                  ><span class="line-content"
+                    >&nbsp;&nbsp;<span class="op">}</span
+                    ><span class="cursor"></span
+                  ></span>
+                </div>
+              </div>
+
+              <div class="statusbar">
+                <span>⌘ main <span class="status-ok">✓ 0 errors</span></span
+                ><span>TypeScript <span class="encoding">UTF-8</span></span>
+              </div>
+            </div>
+            <span class="motion-label"
+              ><span class="status-dot"></span>
+              <span id="motion-status">Animation preview</span></span
+            >
+          </div>
+          <div class="demo-controls">
+            <div class="playback">
+              <button class="icon-button" id="pause" aria-label="Pause demo">
+                Ⅱ</button
+              ><button class="replay" id="replay" aria-label="Replay demo">
+                <span aria-hidden="true">↻</span> Replay
+              </button>
+            </div>
+            <div class="timeline" aria-hidden="true">
+              <span id="progress"></span>
+            </div>
+            <span class="duration" id="time">0:00 / 0:05</span
+            ><span class="demo-quality">CRAFTED DEMO</span>
+          </div>
+        </div>
+        <p class="demo-caption">
+          <span>One example of what we’re building.</span> Screenshot generation
+          is coming with the product release.
+        </p>
+      </section>
+      <section class="how wrap" aria-labelledby="how-title">
+        <div class="how-intro">
+          <p class="eyebrow">LESS TIMELINE. MORE SHOWTIME.</p>
+          <h2 id="how-title">From “look at this”<br />to “watch this.”</h2>
+          <p>
+            For your next launch, feature reveal,<br />or little thing you’re
+            proud of.
+          </p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-number">01</span>
+            <div>
+              <h3>Start with a screenshot</h3>
+              <p>Your interface. Your design. Your starting point.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">02</span>
+            <div>
+              <h3>Give it some movement</h3>
+              <p>The idea: thoughtful reveals and well-timed details.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">03</span>
+            <div>
+              <h3>Make it worth a second look</h3>
+              <p>A product moment made for sharing.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section
+        class="waitlist wrap"
+        id="waitlist"
+        aria-labelledby="waitlist-title"
+      >
+        <div class="waitlist-art" aria-hidden="true">
+          <span class="art-frame art-back"></span
+          ><span class="art-frame art-front">▶</span
+          ><span class="art-spark">✦</span>
+        </div>
+        <p class="eyebrow">YOUR NEXT LAUNCH COULD MOVE A LITTLE.</p>
+        <h2 id="waitlist-title">Be here for the first frame.</h2>
+        <p>Join the waitlist. We’ll email you when it’s ready to try.</p>
+        <form
+          name="waitlist"
+          method="POST"
+          action="/"
+          data-netlify="true"
+          netlify-honeypot="company"
+          id="waitlist-form"
+        >
+          <input type="hidden" name="form-name" value="waitlist" />
+          <p hidden>
+            <label
+              >Leave this empty
+              <input name="company" tabindex="-1" autocomplete="off"
+            /></label>
+          </p>
+          <label class="sr-only" for="email">Email address</label>
+          <div class="form-row">
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Your email address"
+              autocomplete="email"
+              maxlength="254"
+              required
+              aria-describedby="form-note form-status"
+            /><button class="button" type="submit">
+              Keep me in the loop <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <p
+            class="form-status"
+            id="form-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+        <p class="microcopy" id="form-note">
+          Launch updates only. Unsubscribe anytime.
+          <button class="inline-button" data-privacy>Privacy</button>
+        </p>
+      </section>
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2 id="faq-title">A few things<br />you might be wondering.</h2>
+        <div class="faq-items">
+          <details>
+            <summary>Can I upload my own screenshot yet?</summary>
+            <p>
+              Not yet. This is a curated demo of the experience we’re building.
+              Join the waitlist to hear when you can try your own screenshots.
+            </p>
+          </details>
+          <details>
+            <summary>Who is this for?</summary>
+            <p>
+              Designers, developers, and founders who want to show their work in
+              motion — for a launch, a feature announcement, or a social post.
+            </p>
+          </details>
+          <details>
+            <summary>When does it launch, and what will it cost?</summary>
+            <p>
+              We’re still building and haven’t announced a date or pricing.
+              Joining the waitlist is free, with no purchase commitment. We’ll
+              share the details by email.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span class="footer-name">screenshot to animation.</span
+      ><span>Made for things worth showing.</span
+      ><button class="inline-button" data-privacy>Privacy</button>
+    </footer>
+    <dialog id="privacy" aria-labelledby="privacy-title">
+      <form method="dialog">
+        <button
+          class="icon-button close-dialog"
+          aria-label="Close privacy notice"
+        >
+          ×
+        </button>
+      </form>
+      <h2 id="privacy-title">Just the launch updates.</h2>
+      <p>
+        We collect your email address to send news about Screenshot to Animation
+        and let you know when it launches. Joining the waitlist does not create
+        a paid account.
+      </p>
+      <p>
+        Waitlist submissions are processed through Netlify Forms. We don’t sell
+        your email address. You can unsubscribe from any update or reply to
+        request deletion of your signup.
+      </p>
+      <p>
+        This page does not use advertising trackers or store your email in your
+        browser.
+      </p>
+    </dialog>
+  </body>
+</html>

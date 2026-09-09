@@ -1,0 +1,13 @@
+{
+  "name": "screenshot-to-animation",
+  "private": true,
+  "scripts": {
+    "build": "node --check app.js && node build.mjs",
+    "dev": "python3 -m http.server 4173",
+    "test": "npm run build && node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "playwright": "^1.63.0"
+  }
+}
